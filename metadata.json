@@ -1,0 +1,7 @@
+{
+  "name": "FOJNotes AI",
+  "description": "A high-performance voice-to-notes platform that transcribes your thoughts in real-time, automatically structures them into actionable notes, and expands your ideas using Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
